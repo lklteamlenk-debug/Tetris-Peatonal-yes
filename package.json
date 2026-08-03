@@ -1,0 +1,8 @@
+{
+  "name": "tetris-peatonal",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "latest"
+  }
+}
